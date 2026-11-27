@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { GraduationCap } from "lucide-react";
-import profilePhoto from "@/assets/profile-photo-crop.jpeg";
 import { TiltCard } from "@/components/TiltCard";
 import { aboutBio, education, identity } from "@/data";
 
@@ -65,7 +64,7 @@ export const AboutSection = () => {
                 transition={{ type: "spring", stiffness: 200, damping: 15 }}
               >
                 <motion.img
-                  src={profilePhoto}
+                  src="/profile-photo-circle.jpg"
                   alt={identity.name}
                   className="w-full h-full object-cover rounded-full"
                   style={{ objectPosition: "center center" }}
